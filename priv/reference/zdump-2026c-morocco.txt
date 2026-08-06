@@ -1,0 +1,27 @@
+# Reference transitions for IANA tzdata 2026c, produced by the tz project's own tools:
+#   curl -O https://data.iana.org/time-zones/releases/tzdata2026c.tar.gz
+#   tar xzf tzdata2026c.tar.gz -C iana2026c && zic -d zicout iana2026c/africa
+#   TZDIR=$PWD/zicout zdump -v -c 2025,2029 Africa/Casablanca Africa/El_Aaiun
+#
+# zic (tzcode) 2022g
+
+Africa/Casablanca  Sun Feb 23 01:59:59 2025 UT = Sun Feb 23 02:59:59 2025 +01 isdst=1 gmtoff=3600
+Africa/Casablanca  Sun Feb 23 02:00:00 2025 UT = Sun Feb 23 02:00:00 2025 +00 isdst=0 gmtoff=0
+Africa/Casablanca  Sun Apr  6 01:59:59 2025 UT = Sun Apr  6 01:59:59 2025 +00 isdst=0 gmtoff=0
+Africa/Casablanca  Sun Apr  6 02:00:00 2025 UT = Sun Apr  6 03:00:00 2025 +01 isdst=1 gmtoff=3600
+Africa/Casablanca  Sun Feb 15 01:59:59 2026 UT = Sun Feb 15 02:59:59 2026 +01 isdst=1 gmtoff=3600
+Africa/Casablanca  Sun Feb 15 02:00:00 2026 UT = Sun Feb 15 02:00:00 2026 +00 isdst=0 gmtoff=0
+Africa/Casablanca  Sun Mar 22 01:59:59 2026 UT = Sun Mar 22 01:59:59 2026 +00 isdst=0 gmtoff=0
+Africa/Casablanca  Sun Mar 22 02:00:00 2026 UT = Sun Mar 22 03:00:00 2026 +01 isdst=1 gmtoff=3600
+Africa/Casablanca  Sun Sep 20 00:59:59 2026 UT = Sun Sep 20 01:59:59 2026 +01 isdst=1 gmtoff=3600
+Africa/Casablanca  Sun Sep 20 01:00:00 2026 UT = Sun Sep 20 01:00:00 2026 +00 isdst=0 gmtoff=0
+Africa/El_Aaiun    Sun Feb 23 01:59:59 2025 UT = Sun Feb 23 02:59:59 2025 +01 isdst=1 gmtoff=3600
+Africa/El_Aaiun    Sun Feb 23 02:00:00 2025 UT = Sun Feb 23 02:00:00 2025 +00 isdst=0 gmtoff=0
+Africa/El_Aaiun    Sun Apr  6 01:59:59 2025 UT = Sun Apr  6 01:59:59 2025 +00 isdst=0 gmtoff=0
+Africa/El_Aaiun    Sun Apr  6 02:00:00 2025 UT = Sun Apr  6 03:00:00 2025 +01 isdst=1 gmtoff=3600
+Africa/El_Aaiun    Sun Feb 15 01:59:59 2026 UT = Sun Feb 15 02:59:59 2026 +01 isdst=1 gmtoff=3600
+Africa/El_Aaiun    Sun Feb 15 02:00:00 2026 UT = Sun Feb 15 02:00:00 2026 +00 isdst=0 gmtoff=0
+Africa/El_Aaiun    Sun Mar 22 01:59:59 2026 UT = Sun Mar 22 01:59:59 2026 +00 isdst=0 gmtoff=0
+Africa/El_Aaiun    Sun Mar 22 02:00:00 2026 UT = Sun Mar 22 03:00:00 2026 +01 isdst=1 gmtoff=3600
+Africa/El_Aaiun    Sun Sep 20 00:59:59 2026 UT = Sun Sep 20 01:59:59 2026 +01 isdst=1 gmtoff=3600
+Africa/El_Aaiun    Sun Sep 20 01:00:00 2026 UT = Sun Sep 20 01:00:00 2026 +00 isdst=0 gmtoff=0
